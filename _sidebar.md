@@ -1,11 +1,11 @@
 ## 🗂 CS10 학습정리 & 회고 모음
   - [CS01 진법변환기](https://github.com/ffinn92/codesquad-masters-course/wiki/CS01-%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98%EA%B8%B0-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
-  - CS02 리눅스
-  - CS03 영상정보 편집기
-  - CS04 다각형
-  - CS05 메모리 모델
-  - CS06 정수 분류기
-  - CS07 프로세스 스케줄링
-  - CS08 카페 주문 이벤트
-  - CS09 PC방 관리자
-  - CS10 HTTP Client
+  - [CS02 리눅스](https://github.com/ffinn92/codesquad-masters-course/wiki/CS02-%EB%A6%AC%EB%88%85%EC%8A%A4-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [CS03 영상정보 편집기](https://github.com/ffinn92/codesquad-masters-course/wiki/CS03-%EC%98%81%EC%83%81%EC%A0%95%EB%B3%B4-%ED%8E%B8%EC%A7%91%EA%B8%B0-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [CS04 다각형](https://github.com/ffinn92/codesquad-masters-course/wiki/CS04-%EB%8B%A4%EA%B0%81%ED%98%95-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [CS05 메모리 모델](https://github.com/ffinn92/codesquad-masters-course/wiki/CS05-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%AA%A8%EB%8D%B8-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [CS06 정수 분류기](https://github.com/ffinn92/codesquad-masters-course/wiki/CS06-%EC%A0%95%EC%88%98-%EB%B6%84%EB%A5%98%EA%B8%B0-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [CS07 프로세스 스케줄링](https://github.com/ffinn92/codesquad-masters-course/wiki/CS07-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [CS08 카페 주문 이벤트](https://github.com/ffinn92/codesquad-masters-course/wiki/CS08-%EC%B9%B4%ED%8E%98-%EC%A3%BC%EB%AC%B8-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [CS09 PC방 관리자](https://github.com/ffinn92/codesquad-masters-course/wiki/CS09-PC%EB%B0%A9-%EA%B4%80%EB%A6%AC%EC%9E%90-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [CS10 HTTP Client](https://github.com/ffinn92/codesquad-masters-course/wiki/CS10-HTTP-Client-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
