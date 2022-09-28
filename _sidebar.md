@@ -10,8 +10,13 @@
   - [CS09 PC방 관리자](https://github.com/ffinn92/codesquad-masters-course/wiki/CS09-PC%EB%B0%A9-%EA%B4%80%EB%A6%AC%EC%9E%90-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
   - [CS10 HTTP Client](https://github.com/ffinn92/codesquad-masters-course/wiki/CS10-HTTP-Client-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
 
-## 🗂 백엔드 Java클래스 & 회고 모음
-  - [사다리 게임]()
-  - [로또 게임]()
-  - [스프링 카페]()
-  - [Java WAS]() 
+## 🗂 백엔드 Java클래스 학습정리 & 회고 모음
+  - [사다리 게임](https://github.com/ffinn92/codesquad-masters-course/wiki/%EC%82%AC%EB%8B%A4%EB%A6%AC-%EA%B2%8C%EC%9E%84-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [로또 게임](https://github.com/ffinn92/codesquad-masters-course/wiki/%EB%A1%9C%EB%98%90-%EA%B2%8C%EC%9E%84-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [스프링 카페](https://github.com/ffinn92/codesquad-masters-course/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%B9%B4%ED%8E%98-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+  - [Java WAS](https://github.com/ffinn92/codesquad-masters-course/wiki/Java-WAS-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0) 
+
+## 🗂 마스터즈 프로젝트 학습정리 & 회고 모음
+  - [Todo List]()
+  - [Side dish]()
+  - [Airbnb]()
