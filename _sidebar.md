@@ -1,5 +1,5 @@
 ## 🗂 CS10 학습정리 & 회고 모음
-  - CS01 진법변환기
+  - [CS01 진법변환기](https://github.com/ffinn92/codesquad-masters-course/wiki/CS01-%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98%EA%B8%B0-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
   - CS02 리눅스
   - CS03 영상정보 편집기
   - CS04 다각형
